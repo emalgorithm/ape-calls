@@ -1,0 +1,914 @@
+{
+ "seed": 20261019,
+ "version": 2,
+ "perDimension": {
+  "cross": 40,
+  "within": 10
+ },
+ "perBand": {
+  "cross": 8,
+  "within": 2
+ },
+ "items": [
+  {
+   "dimension": "acoustic",
+   "i": 17,
+   "j": 40,
+   "band": "3.5-4.5",
+   "meanAgent": 4.0,
+   "id": 1,
+   "scope": "cross"
+  },
+  {
+   "dimension": "semantic",
+   "i": 3,
+   "j": 64,
+   "band": "3.5-4.5",
+   "meanAgent": 4.25,
+   "id": 2,
+   "scope": "cross"
+  },
+  {
+   "dimension": "semantic",
+   "i": 29,
+   "j": 23,
+   "band": "1-1.5",
+   "meanAgent": 1.25,
+   "id": 3,
+   "scope": "cross"
+  },
+  {
+   "dimension": "acoustic",
+   "i": 18,
+   "j": 72,
+   "band": "1-1.5",
+   "meanAgent": 1.25,
+   "id": 4,
+   "scope": "cross"
+  },
+  {
+   "dimension": "semantic",
+   "i": 77,
+   "j": 3,
+   "band": "1-1.5",
+   "meanAgent": 1.0,
+   "id": 5,
+   "scope": "cross"
+  },
+  {
+   "dimension": "acoustic",
+   "i": 45,
+   "j": 14,
+   "band": "1-1.5",
+   "meanAgent": 1.0,
+   "id": 6,
+   "scope": "cross"
+  },
+  {
+   "dimension": "semantic",
+   "i": 11,
+   "j": 76,
+   "band": "4.5-5",
+   "meanAgent": 5.0,
+   "id": 7,
+   "scope": "cross"
+  },
+  {
+   "dimension": "semantic",
+   "i": 0,
+   "j": 67,
+   "band": "3.5-4.5",
+   "meanAgent": 4.25,
+   "id": 8,
+   "scope": "cross"
+  },
+  {
+   "dimension": "acoustic",
+   "i": 0,
+   "j": 36,
+   "band": "1.5-2.5",
+   "meanAgent": 1.5,
+   "id": 9,
+   "scope": "cross"
+  },
+  {
+   "dimension": "semantic",
+   "i": 60,
+   "j": 68,
+   "band": "3.5-4.5",
+   "meanAgent": 3.5,
+   "scope": "within",
+   "id": 10
+  },
+  {
+   "dimension": "semantic",
+   "i": 37,
+   "j": 47,
+   "band": "1-1.5",
+   "meanAgent": 1.0,
+   "scope": "within",
+   "id": 11
+  },
+  {
+   "dimension": "acoustic",
+   "i": 47,
+   "j": 55,
+   "band": "4.5-5",
+   "meanAgent": 4.5,
+   "id": 12,
+   "scope": "cross"
+  },
+  {
+   "dimension": "acoustic",
+   "i": 62,
+   "j": 5,
+   "band": "1-1.5",
+   "meanAgent": 1.25,
+   "id": 13,
+   "scope": "cross"
+  },
+  {
+   "dimension": "acoustic",
+   "i": 33,
+   "j": 25,
+   "band": "1.5-2.5",
+   "meanAgent": 2.0,
+   "scope": "within",
+   "id": 14
+  },
+  {
+   "dimension": "acoustic",
+   "i": 18,
+   "j": 51,
+   "band": "2.5-3.5",
+   "meanAgent": 3.0,
+   "id": 15,
+   "scope": "cross"
+  },
+  {
+   "dimension": "semantic",
+   "i": 51,
+   "j": 43,
+   "band": "1-1.5",
+   "meanAgent": 1.0,
+   "scope": "within",
+   "id": 16
+  },
+  {
+   "dimension": "semantic",
+   "i": 69,
+   "j": 27,
+   "band": "1.5-2.5",
+   "meanAgent": 1.75,
+   "id": 17,
+   "scope": "cross"
+  },
+  {
+   "dimension": "acoustic",
+   "i": 40,
+   "j": 20,
+   "band": "4.5-5",
+   "meanAgent": 4.5,
+   "id": 18,
+   "scope": "cross"
+  },
+  {
+   "dimension": "semantic",
+   "i": 21,
+   "j": 33,
+   "band": "4.5-5",
+   "meanAgent": 4.5,
+   "id": 19,
+   "scope": "cross"
+  },
+  {
+   "dimension": "semantic",
+   "i": 27,
+   "j": 45,
+   "band": "2.5-3.5",
+   "meanAgent": 2.75,
+   "id": 20,
+   "scope": "cross"
+  },
+  {
+   "dimension": "semantic",
+   "i": 3,
+   "j": 74,
+   "band": "1-1.5",
+   "meanAgent": 1.0,
+   "id": 21,
+   "scope": "cross"
+  },
+  {
+   "dimension": "acoustic",
+   "i": 18,
+   "j": 49,
+   "band": "3.5-4.5",
+   "meanAgent": 3.5,
+   "id": 22,
+   "scope": "cross"
+  },
+  {
+   "dimension": "semantic",
+   "i": 43,
+   "j": 75,
+   "band": "4.5-5",
+   "meanAgent": 4.5,
+   "id": 23,
+   "scope": "cross"
+  },
+  {
+   "dimension": "semantic",
+   "i": 36,
+   "j": 73,
+   "band": "1-1.5",
+   "meanAgent": 1.0,
+   "id": 24,
+   "scope": "cross"
+  },
+  {
+   "dimension": "acoustic",
+   "i": 31,
+   "j": 62,
+   "band": "2.5-3.5",
+   "meanAgent": 2.5,
+   "id": 25,
+   "scope": "cross"
+  },
+  {
+   "dimension": "acoustic",
+   "i": 33,
+   "j": 36,
+   "band": "1.5-2.5",
+   "meanAgent": 2.0,
+   "id": 26,
+   "scope": "cross"
+  },
+  {
+   "dimension": "semantic",
+   "i": 22,
+   "j": 24,
+   "band": "4.5-5",
+   "meanAgent": 5.0,
+   "scope": "within",
+   "id": 27
+  },
+  {
+   "dimension": "semantic",
+   "i": 24,
+   "j": 20,
+   "band": "2.5-3.5",
+   "meanAgent": 2.75,
+   "scope": "within",
+   "id": 28
+  },
+  {
+   "dimension": "semantic",
+   "i": 8,
+   "j": 2,
+   "band": "1.5-2.5",
+   "meanAgent": 1.5,
+   "scope": "within",
+   "id": 29
+  },
+  {
+   "dimension": "semantic",
+   "i": 63,
+   "j": 0,
+   "band": "3.5-4.5",
+   "meanAgent": 4.0,
+   "id": 30,
+   "scope": "cross"
+  },
+  {
+   "dimension": "semantic",
+   "i": 19,
+   "j": 71,
+   "band": "2.5-3.5",
+   "meanAgent": 2.5,
+   "id": 31,
+   "scope": "cross"
+  },
+  {
+   "dimension": "semantic",
+   "i": 54,
+   "j": 7,
+   "band": "2.5-3.5",
+   "meanAgent": 2.5,
+   "id": 32,
+   "scope": "cross"
+  },
+  {
+   "dimension": "acoustic",
+   "i": 32,
+   "j": 28,
+   "band": "1-1.5",
+   "meanAgent": 1.0,
+   "scope": "within",
+   "id": 33
+  },
+  {
+   "dimension": "semantic",
+   "i": 16,
+   "j": 60,
+   "band": "1.5-2.5",
+   "meanAgent": 1.5,
+   "id": 34,
+   "scope": "cross"
+  },
+  {
+   "dimension": "acoustic",
+   "i": 40,
+   "j": 33,
+   "band": "4.5-5",
+   "meanAgent": 4.5,
+   "id": 35,
+   "scope": "cross"
+  },
+  {
+   "dimension": "semantic",
+   "i": 31,
+   "j": 45,
+   "band": "4.5-5",
+   "meanAgent": 4.5,
+   "id": 36,
+   "scope": "cross"
+  },
+  {
+   "dimension": "semantic",
+   "i": 39,
+   "j": 47,
+   "band": "3.5-4.5",
+   "meanAgent": 4.25,
+   "scope": "within",
+   "id": 37
+  },
+  {
+   "dimension": "semantic",
+   "i": 50,
+   "j": 32,
+   "band": "3.5-4.5",
+   "meanAgent": 3.5,
+   "id": 38,
+   "scope": "cross"
+  },
+  {
+   "dimension": "acoustic",
+   "i": 4,
+   "j": 63,
+   "band": "1-1.5",
+   "meanAgent": 1.25,
+   "id": 39,
+   "scope": "cross"
+  },
+  {
+   "dimension": "acoustic",
+   "i": 72,
+   "j": 47,
+   "band": "2.5-3.5",
+   "meanAgent": 3.0,
+   "id": 40,
+   "scope": "cross"
+  },
+  {
+   "dimension": "acoustic",
+   "i": 64,
+   "j": 48,
+   "band": "3.5-4.5",
+   "meanAgent": 4.0,
+   "id": 41,
+   "scope": "cross"
+  },
+  {
+   "dimension": "acoustic",
+   "i": 59,
+   "j": 27,
+   "band": "3.5-4.5",
+   "meanAgent": 4.0,
+   "id": 42,
+   "scope": "cross"
+  },
+  {
+   "dimension": "semantic",
+   "i": 55,
+   "j": 33,
+   "band": "4.5-5",
+   "meanAgent": 5.0,
+   "id": 43,
+   "scope": "cross"
+  },
+  {
+   "dimension": "acoustic",
+   "i": 65,
+   "j": 47,
+   "band": "1-1.5",
+   "meanAgent": 1.0,
+   "id": 44,
+   "scope": "cross"
+  },
+  {
+   "dimension": "semantic",
+   "i": 62,
+   "j": 61,
+   "band": "1.5-2.5",
+   "meanAgent": 2.0,
+   "scope": "within",
+   "id": 45
+  },
+  {
+   "dimension": "semantic",
+   "i": 67,
+   "j": 29,
+   "band": "1.5-2.5",
+   "meanAgent": 1.5,
+   "id": 46,
+   "scope": "cross"
+  },
+  {
+   "dimension": "semantic",
+   "i": 29,
+   "j": 9,
+   "band": "4.5-5",
+   "meanAgent": 5.0,
+   "id": 47,
+   "scope": "cross"
+  },
+  {
+   "dimension": "semantic",
+   "i": 17,
+   "j": 75,
+   "band": "1.5-2.5",
+   "meanAgent": 1.5,
+   "id": 48,
+   "scope": "cross"
+  },
+  {
+   "dimension": "semantic",
+   "i": 42,
+   "j": 53,
+   "band": "1-1.5",
+   "meanAgent": 1.0,
+   "id": 49,
+   "scope": "cross"
+  },
+  {
+   "dimension": "semantic",
+   "i": 19,
+   "j": 57,
+   "band": "4.5-5",
+   "meanAgent": 4.5,
+   "id": 50,
+   "scope": "cross"
+  },
+  {
+   "dimension": "semantic",
+   "i": 47,
+   "j": 70,
+   "band": "1.5-2.5",
+   "meanAgent": 2.0,
+   "id": 51,
+   "scope": "cross"
+  },
+  {
+   "dimension": "acoustic",
+   "i": 45,
+   "j": 49,
+   "band": "2.5-3.5",
+   "meanAgent": 2.5,
+   "scope": "within",
+   "id": 52
+  },
+  {
+   "dimension": "semantic",
+   "i": 62,
+   "j": 52,
+   "band": "1-1.5",
+   "meanAgent": 1.0,
+   "id": 53,
+   "scope": "cross"
+  },
+  {
+   "dimension": "semantic",
+   "i": 74,
+   "j": 16,
+   "band": "1.5-2.5",
+   "meanAgent": 2.0,
+   "id": 54,
+   "scope": "cross"
+  },
+  {
+   "dimension": "acoustic",
+   "i": 50,
+   "j": 71,
+   "band": "1.5-2.5",
+   "meanAgent": 1.5,
+   "id": 55,
+   "scope": "cross"
+  },
+  {
+   "dimension": "acoustic",
+   "i": 6,
+   "j": 64,
+   "band": "1.5-2.5",
+   "meanAgent": 1.75,
+   "id": 56,
+   "scope": "cross"
+  },
+  {
+   "dimension": "semantic",
+   "i": 35,
+   "j": 26,
+   "band": "4.5-5",
+   "meanAgent": 5.0,
+   "scope": "within",
+   "id": 57
+  },
+  {
+   "dimension": "acoustic",
+   "i": 77,
+   "j": 71,
+   "band": "1-1.5",
+   "meanAgent": 1.0,
+   "scope": "within",
+   "id": 58
+  },
+  {
+   "dimension": "semantic",
+   "i": 2,
+   "j": 27,
+   "band": "2.5-3.5",
+   "meanAgent": 2.75,
+   "id": 59,
+   "scope": "cross"
+  },
+  {
+   "dimension": "acoustic",
+   "i": 39,
+   "j": 30,
+   "band": "3.5-4.5",
+   "meanAgent": 3.5,
+   "id": 60,
+   "scope": "cross"
+  },
+  {
+   "dimension": "semantic",
+   "i": 3,
+   "j": 41,
+   "band": "2.5-3.5",
+   "meanAgent": 2.75,
+   "id": 61,
+   "scope": "cross"
+  },
+  {
+   "dimension": "acoustic",
+   "i": 46,
+   "j": 36,
+   "band": "4.5-5",
+   "meanAgent": 4.75,
+   "scope": "within",
+   "id": 62
+  },
+  {
+   "dimension": "semantic",
+   "i": 69,
+   "j": 11,
+   "band": "1.5-2.5",
+   "meanAgent": 1.5,
+   "id": 63,
+   "scope": "cross"
+  },
+  {
+   "dimension": "acoustic",
+   "i": 39,
+   "j": 33,
+   "band": "1-1.5",
+   "meanAgent": 1.0,
+   "id": 64,
+   "scope": "cross"
+  },
+  {
+   "dimension": "semantic",
+   "i": 47,
+   "j": 17,
+   "band": "2.5-3.5",
+   "meanAgent": 2.5,
+   "id": 65,
+   "scope": "cross"
+  },
+  {
+   "dimension": "acoustic",
+   "i": 21,
+   "j": 60,
+   "band": "2.5-3.5",
+   "meanAgent": 3.0,
+   "id": 66,
+   "scope": "cross"
+  },
+  {
+   "dimension": "acoustic",
+   "i": 60,
+   "j": 13,
+   "band": "1.5-2.5",
+   "meanAgent": 2.25,
+   "id": 67,
+   "scope": "cross"
+  },
+  {
+   "dimension": "semantic",
+   "i": 59,
+   "j": 12,
+   "band": "1-1.5",
+   "meanAgent": 1.0,
+   "id": 68,
+   "scope": "cross"
+  },
+  {
+   "dimension": "acoustic",
+   "i": 64,
+   "j": 24,
+   "band": "2.5-3.5",
+   "meanAgent": 2.5,
+   "id": 69,
+   "scope": "cross"
+  },
+  {
+   "dimension": "semantic",
+   "i": 42,
+   "j": 3,
+   "band": "2.5-3.5",
+   "meanAgent": 3.25,
+   "id": 70,
+   "scope": "cross"
+  },
+  {
+   "dimension": "acoustic",
+   "i": 23,
+   "j": 45,
+   "band": "1.5-2.5",
+   "meanAgent": 1.75,
+   "id": 71,
+   "scope": "cross"
+  },
+  {
+   "dimension": "semantic",
+   "i": 30,
+   "j": 53,
+   "band": "4.5-5",
+   "meanAgent": 4.75,
+   "id": 72,
+   "scope": "cross"
+  },
+  {
+   "dimension": "acoustic",
+   "i": 46,
+   "j": 40,
+   "band": "1.5-2.5",
+   "meanAgent": 2.25,
+   "scope": "within",
+   "id": 73
+  },
+  {
+   "dimension": "acoustic",
+   "i": 47,
+   "j": 40,
+   "band": "4.5-5",
+   "meanAgent": 4.5,
+   "scope": "within",
+   "id": 74
+  },
+  {
+   "dimension": "semantic",
+   "i": 35,
+   "j": 27,
+   "band": "2.5-3.5",
+   "meanAgent": 2.75,
+   "scope": "within",
+   "id": 75
+  },
+  {
+   "dimension": "semantic",
+   "i": 0,
+   "j": 69,
+   "band": "3.5-4.5",
+   "meanAgent": 3.75,
+   "id": 76,
+   "scope": "cross"
+  },
+  {
+   "dimension": "acoustic",
+   "i": 10,
+   "j": 30,
+   "band": "2.5-3.5",
+   "meanAgent": 2.5,
+   "id": 77,
+   "scope": "cross"
+  },
+  {
+   "dimension": "acoustic",
+   "i": 17,
+   "j": 20,
+   "band": "3.5-4.5",
+   "meanAgent": 3.5,
+   "scope": "within",
+   "id": 78
+  },
+  {
+   "dimension": "acoustic",
+   "i": 65,
+   "j": 14,
+   "band": "1.5-2.5",
+   "meanAgent": 1.75,
+   "id": 79,
+   "scope": "cross"
+  },
+  {
+   "dimension": "acoustic",
+   "i": 36,
+   "j": 2,
+   "band": "4.5-5",
+   "meanAgent": 4.75,
+   "id": 80,
+   "scope": "cross"
+  },
+  {
+   "dimension": "acoustic",
+   "i": 64,
+   "j": 26,
+   "band": "2.5-3.5",
+   "meanAgent": 2.75,
+   "id": 81,
+   "scope": "cross"
+  },
+  {
+   "dimension": "acoustic",
+   "i": 26,
+   "j": 66,
+   "band": "4.5-5",
+   "meanAgent": 4.5,
+   "id": 82,
+   "scope": "cross"
+  },
+  {
+   "dimension": "acoustic",
+   "i": 7,
+   "j": 9,
+   "band": "2.5-3.5",
+   "meanAgent": 2.5,
+   "scope": "within",
+   "id": 83
+  },
+  {
+   "dimension": "semantic",
+   "i": 63,
+   "j": 36,
+   "band": "3.5-4.5",
+   "meanAgent": 3.5,
+   "id": 84,
+   "scope": "cross"
+  },
+  {
+   "dimension": "acoustic",
+   "i": 22,
+   "j": 40,
+   "band": "4.5-5",
+   "meanAgent": 4.5,
+   "id": 85,
+   "scope": "cross"
+  },
+  {
+   "dimension": "acoustic",
+   "i": 40,
+   "j": 3,
+   "band": "2.5-3.5",
+   "meanAgent": 2.5,
+   "id": 86,
+   "scope": "cross"
+  },
+  {
+   "dimension": "acoustic",
+   "i": 77,
+   "j": 37,
+   "band": "3.5-4.5",
+   "meanAgent": 3.75,
+   "id": 87,
+   "scope": "cross"
+  },
+  {
+   "dimension": "semantic",
+   "i": 35,
+   "j": 41,
+   "band": "3.5-4.5",
+   "meanAgent": 3.75,
+   "id": 88,
+   "scope": "cross"
+  },
+  {
+   "dimension": "semantic",
+   "i": 62,
+   "j": 50,
+   "band": "1.5-2.5",
+   "meanAgent": 1.75,
+   "id": 89,
+   "scope": "cross"
+  },
+  {
+   "dimension": "acoustic",
+   "i": 55,
+   "j": 4,
+   "band": "4.5-5",
+   "meanAgent": 4.5,
+   "id": 90,
+   "scope": "cross"
+  },
+  {
+   "dimension": "acoustic",
+   "i": 58,
+   "j": 20,
+   "band": "1-1.5",
+   "meanAgent": 1.0,
+   "id": 91,
+   "scope": "cross"
+  },
+  {
+   "dimension": "acoustic",
+   "i": 59,
+   "j": 18,
+   "band": "1-1.5",
+   "meanAgent": 1.0,
+   "id": 92,
+   "scope": "cross"
+  },
+  {
+   "dimension": "acoustic",
+   "i": 4,
+   "j": 40,
+   "band": "3.5-4.5",
+   "meanAgent": 3.5,
+   "id": 93,
+   "scope": "cross"
+  },
+  {
+   "dimension": "semantic",
+   "i": 31,
+   "j": 23,
+   "band": "1-1.5",
+   "meanAgent": 1.25,
+   "id": 94,
+   "scope": "cross"
+  },
+  {
+   "dimension": "acoustic",
+   "i": 31,
+   "j": 76,
+   "band": "3.5-4.5",
+   "meanAgent": 4.0,
+   "id": 95,
+   "scope": "cross"
+  },
+  {
+   "dimension": "acoustic",
+   "i": 59,
+   "j": 17,
+   "band": "4.5-5",
+   "meanAgent": 4.5,
+   "id": 96,
+   "scope": "cross"
+  },
+  {
+   "dimension": "semantic",
+   "i": 54,
+   "j": 2,
+   "band": "3.5-4.5",
+   "meanAgent": 4.0,
+   "id": 97,
+   "scope": "cross"
+  },
+  {
+   "dimension": "acoustic",
+   "i": 17,
+   "j": 16,
+   "band": "3.5-4.5",
+   "meanAgent": 4.0,
+   "scope": "within",
+   "id": 98
+  },
+  {
+   "dimension": "semantic",
+   "i": 55,
+   "j": 17,
+   "band": "2.5-3.5",
+   "meanAgent": 3.25,
+   "id": 99,
+   "scope": "cross"
+  },
+  {
+   "dimension": "acoustic",
+   "i": 39,
+   "j": 0,
+   "band": "1.5-2.5",
+   "meanAgent": 1.5,
+   "id": 100,
+   "scope": "cross"
+  }
+ ]
+}

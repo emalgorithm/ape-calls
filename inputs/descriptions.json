@@ -1,0 +1,644 @@
+{
+ "calls": [
+  {
+   "number": 1,
+   "id": 11,
+   "species": "Chimpanzee",
+   "name": "Alarm Bark",
+   "context": "Given on encountering dangerous animals such as snakes, leopards or buffalo, and at dead or dying group members; also at unfamiliar, disturbing objects.",
+   "acoustics": "Loud, long (over about 170 ms), pure-toned call of middle pitch with an early pitch peak; repeated in longer series than in other contexts."
+  },
+  {
+   "number": 2,
+   "id": 12,
+   "species": "Chimpanzee",
+   "name": "Alert Hoo",
+   "context": "Given on discovering concealed threats, especially camouflaged venomous snakes or wire snares; also at puzzling or unusual events such as earth tremors.",
+   "acoustics": "Quiet, low-pitched (under 500 Hz), short tonal units with little frequency modulation, usually in series at slow rates; peak pitch often higher than resting or travel variants."
+  },
+  {
+   "number": 3,
+   "id": 13,
+   "species": "Chimpanzee",
+   "name": "Bark",
+   "context": "During social excitement and agonistic encounters, notably by onlookers of fights or displays; also as threats toward distant opponents or other species.",
+   "acoustics": "Loud, sharp calls with abrupt onset, often noisy and generally low-pitched, with a rise-fall frequency contour; shorter and lower than high-pitched distress calls; single or in short series."
+  },
+  {
+   "number": 4,
+   "id": 14,
+   "species": "Chimpanzee",
+   "name": "Build Up",
+   "context": "Within long-distance calling sequences given during displays, travel, arrival at food sources, feeding and rest; prolonged when companions join in chorus.",
+   "acoustics": "Rhythmic series of short, low-frequency tonal units sounded on both inhalation and exhalation, growing louder and grading into a loud, high-pitched culmination."
+  },
+  {
+   "number": 5,
+   "id": 15,
+   "species": "Chimpanzee",
+   "name": "Climax Scream",
+   "context": "At the peak of long-distance calling sequences given while travelling, resting or feeding in food trees, often recruiting others and when calling in chorus.",
+   "acoustics": "One to several very loud, high-pitched units in quick succession, with the highest fundamental frequency in the repertoire; far-carrying, and preceded by a rapid panted series."
+  },
+  {
+   "number": 6,
+   "id": 16,
+   "species": "Chimpanzee",
+   "name": "Copulation Pant",
+   "context": "Given by males during copulation, which occurs mainly with females at maximal sexual swelling.",
+   "acoustics": "Rapid, regular rhythmic breathing sounds, usually unvoiced, soft and low-frequency, though louder than the same breathing pattern in greeting or grooming."
+  },
+  {
+   "number": 7,
+   "id": 17,
+   "species": "Chimpanzee",
+   "name": "Copulation Scream",
+   "context": "Given by females during copulation, beginning after mounting and intromission and continuing into its final stage.",
+   "acoustics": "Rhythmic series of short, high-pitched tonal units with clear harmonics (fundamental about 700-1000 Hz), given in fast succession; audible to about 50 m."
+  },
+  {
+   "number": 8,
+   "id": 18,
+   "species": "Chimpanzee",
+   "name": "Cough",
+   "context": "Given by a dominant, annoyed individual to a subordinate as a mild threat, e.g. a mother toward a playmate wrestling too roughly with her offspring.",
+   "acoustics": "Short, single, low-frequency noisy sound uttered through a slightly open mouth, without harmonic structure; a one-syllable unit."
+  },
+  {
+   "number": 9,
+   "id": 19,
+   "species": "Chimpanzee",
+   "name": "Food Grunt",
+   "context": "Given when approaching, collecting or eating food, especially on arrival at a food patch and during the first seconds to minutes of feeding.",
+   "acoustics": "Soft, low-pitched, noisy and weakly tonal units in long bouts of many calls with irregular timing, not panted; grades into higher-pitched, tonal variants."
+  },
+  {
+   "number": 10,
+   "id": 20,
+   "species": "Chimpanzee",
+   "name": "Greeting Grunt",
+   "context": "Given by subordinates to higher-ranking individuals when approaching or greeting them, or as submission to an approaching aggressive individual.",
+   "acoustics": "Series of noisy, low-frequency units panted in a rapid rhythm, sounded on both inhalation and exhalation; soft to loud, grading into sharper, louder panted calls."
+  },
+  {
+   "number": 11,
+   "id": 21,
+   "species": "Chimpanzee",
+   "name": "Grunt",
+   "context": "Given during rest and nest building, and in short exchanges between affiliated individuals as they start travelling or resting or hear another approaching.",
+   "acoustics": "Soft, short, low-frequency units given singly or in short bouts of few calls."
+  },
+  {
+   "number": 12,
+   "id": 22,
+   "species": "Chimpanzee",
+   "name": "Infant Hoo",
+   "context": "By infants seeking the mother, e.g. when unable to reach the nipple, after separation or when begging food; also by mothers recalling a lagging infant.",
+   "acoustics": "A single soft, tonal, low-frequency unit, sometimes uttered several times in succession rather than as a continuous rising and falling series."
+  },
+  {
+   "number": 13,
+   "id": 23,
+   "species": "Chimpanzee",
+   "name": "Hunt Bark",
+   "context": "Given while hunting monkeys, chiefly red colobus, or while watching others hunt.",
+   "acoustics": "Short exhaled call (under about 170 ms) with a rise-fall frequency contour, usually single rather than linked by audible inhalations, and followed by further calling."
+  },
+  {
+   "number": 14,
+   "id": 24,
+   "species": "Chimpanzee",
+   "name": "Laughter",
+   "context": "During social play, especially physical-contact play such as wrestling, tickling and play-biting; given mostly by infants and juveniles.",
+   "acoustics": "Hoarse, noisy, low-frequency units in irregular rhythm, produced on alternating exhalations and inhalations, with voicing mainly on the inhalation and irregular vocal-fold vibration."
+  },
+  {
+   "number": 15,
+   "id": 25,
+   "species": "Chimpanzee",
+   "name": "Nest Grunt",
+   "context": "Given when looking for a nest site, while building a nest, or when settling down for the night.",
+   "acoustics": "A distinctive doubled call made of two units, given around nest building."
+  },
+  {
+   "number": 16,
+   "id": 26,
+   "species": "Chimpanzee",
+   "name": "Pant",
+   "context": "During greetings, often with the open mouth pressed against the partner, during grooming, and in intense excitement such as arrival at a rich food source.",
+   "acoustics": "Soft, usually unvoiced, low-frequency breathing sounds in a rapid, regular rhythm, with audible inhalations as well as exhalations."
+  },
+  {
+   "number": 17,
+   "id": 27,
+   "species": "Chimpanzee",
+   "name": "Panted Bark",
+   "context": "Given by subordinates in tense greetings, when meeting or about to join dominant individuals.",
+   "acoustics": "Series of loud, sharp exhaled units with abrupt onsets, joined by voiced inhalations; intermediate in a graded series between low, noisy panted units and frenzied high-intensity ones."
+  },
+  {
+   "number": 18,
+   "id": 28,
+   "species": "Chimpanzee",
+   "name": "Panted Scream",
+   "context": "Given by highly fearful subordinates, typically in submissive greeting after an aggressive gesture from a dominant.",
+   "acoustics": "Frenzied, rapid series of loud, high-pitched units separated by audible panted breaths; the most intense extreme of the graded series of panted submissive calls."
+  },
+  {
+   "number": 19,
+   "id": 29,
+   "species": "Chimpanzee",
+   "name": "Rest Hoo",
+   "context": "Given while resting or otherwise stationary, including feeding, often toward the end of a resting bout and mainly when close companions are nearby.",
+   "acoustics": "Quiet, tonal, low-pitched single unit (peak about 220 Hz), longer (about 0.3 s) and more frequency-modulated than travel variants; almost never repeated in series."
+  },
+  {
+   "number": 20,
+   "id": 30,
+   "species": "Chimpanzee",
+   "name": "Roar",
+   "context": "During charging displays by highly aroused individuals, and in aggression within the group and toward neighbouring communities.",
+   "acoustics": "Continuous, low-pitched loud calling that replaces the high-pitched peak units at the culmination of long-distance calling sequences."
+  },
+  {
+   "number": 21,
+   "id": 31,
+   "species": "Chimpanzee",
+   "name": "Scream",
+   "context": "During agonistic interactions, mainly by victims and less often by aggressors; also during intense social excitement or feeding.",
+   "acoustics": "Loud, high-pitched, arched tonal units with variable harmonics and noise, almost always in bouts of seconds to minutes and mainly exhaled; contour ending differs between victims and aggressors."
+  },
+  {
+   "number": 22,
+   "id": 32,
+   "species": "Chimpanzee",
+   "name": "Sos Scream",
+   "context": "Given by victims during or after being physically attacked or chased by a group member; also on detecting a leopard.",
+   "acoustics": "Loud, conspicuous high-pitched tonal units with harmonics in long, slow series; units longer (about 0.4-0.6 s), higher (mean pitch about 650-700 Hz) and later-peaking than under mild threat."
+  },
+  {
+   "number": 23,
+   "id": 33,
+   "species": "Chimpanzee",
+   "name": "Tantrum Scream",
+   "context": "Given by infants and juveniles in temper tantrums when the mother refuses carrying, nursing or food sharing; social frustration without physical threat.",
+   "acoustics": "Loud, high-pitched tonal units in prolonged bouts, very similar to severe-attack calls; intense bouts voiced on both high-energy exhalations and low-energy inhalations, sometimes breaking into hoarse rasping."
+  },
+  {
+   "number": 24,
+   "id": 34,
+   "species": "Chimpanzee",
+   "name": "Travel Hoo",
+   "context": "Given just before or at departure by individuals initiating travel or recruiting companions, especially when allies are present; also during travel.",
+   "acoustics": "Quiet, low-pitched (100-200 Hz), short (0.1-0.2 s), barely modulated voiced units, usually two or three per bout with stepwise falling pitch and short intervals."
+  },
+  {
+   "number": 25,
+   "id": 35,
+   "species": "Chimpanzee",
+   "name": "Whimper",
+   "context": "Given by distressed infants and juveniles separated from the mother or refused carrying or feeding; also by frustrated adults begging or in competitive feeding.",
+   "acoustics": "Series of soft, low-frequency tonal units with variable harmonics, whose pitch and loudness rise and fall across the bout and may build into loud high-pitched calling."
+  },
+  {
+   "number": 26,
+   "id": 0,
+   "species": "Bonobo",
+   "name": "Contest Hoot",
+   "context": "Directed by males at a particular individual in agonistic challenges, often before a chase; also during play.",
+   "acoustics": "Series of brief, tonal, low-noise units with a shallow arched pitch contour peaking near 2.3 kHz, at one or two per second."
+  },
+  {
+   "number": 27,
+   "id": 1,
+   "species": "Bonobo",
+   "name": "Grunt",
+   "context": "Given during calm feeding and close-range foraging, especially on less-preferred foods.",
+   "acoustics": "Soft, very brief, low-pitched, breathy noisy sounds, mostly unvoiced with formant bands, given singly or in irregular series."
+  },
+  {
+   "number": 28,
+   "id": 2,
+   "species": "Bonobo",
+   "name": "High Hoot",
+   "context": "Exchanged between out-of-sight parties during feeding, rest and travel, often before party movement; also in group excitement, alarm at disturbances, agonistic chases and on finding food trees.",
+   "acoustics": "Loud, far-carrying, high-pitched tonal units (about 0.25 s) with an arched contour peaking near 2.3 kHz, in rhythmic bouts; variants include isolated rise-fall units, units with a noisy or rasping part, and shorter, medium-intensity units."
+  },
+  {
+   "number": 29,
+   "id": 3,
+   "species": "Bonobo",
+   "name": "Low Hoot",
+   "context": "Given before or during travel and when separated parties reunite; also during group excitement.",
+   "acoustics": "Rapid rhythmic series of short, very low-pitched, noisy units voiced on both inhalation and exhalation, about three or four per second."
+  },
+  {
+   "number": 30,
+   "id": 4,
+   "species": "Bonobo",
+   "name": "Pant Grunt",
+   "context": "Directed by lower-ranking to higher-ranking individuals, mostly males, on approach, before expected aggression or at reconciliation.",
+   "acoustics": "Rhythmic series of very brief, breathy, partly noisy exhalations with abrupt onset and rising pitch, one or two per second; inhalations silent."
+  },
+  {
+   "number": 31,
+   "id": 5,
+   "species": "Bonobo",
+   "name": "Pant Laugh",
+   "context": "Given during social play such as wrestling, chasing and tickling, mostly by the subordinate partner.",
+   "acoustics": "Usually soft, low-pitched, noisy panting in irregular accelerating and decelerating series, produced on exhalation or alternating exhalation and inhalation."
+  },
+  {
+   "number": 32,
+   "id": 6,
+   "species": "Bonobo",
+   "name": "Peep",
+   "context": "Given mostly during feeding, especially on preferred foods, and in calm exchanges among nearby individuals.",
+   "acoustics": "Very brief (about 0.1 s), soft, high-pitched, closed-mouth pure tonal calls with a flat or slightly modulated contour and few harmonics."
+  },
+  {
+   "number": 33,
+   "id": 7,
+   "species": "Bonobo",
+   "name": "Peep Yelp",
+   "context": "Given during feeding and in calm exchanges among nearby individuals; also by subordinates facing aggression.",
+   "acoustics": "Soft, brief (about 0.15 s), moderately high-pitched pure tonal calls with few harmonics and a variable, usually rising or arched contour."
+  },
+  {
+   "number": 34,
+   "id": 8,
+   "species": "Bonobo",
+   "name": "Scream",
+   "context": "Given by victims of aggression and in other stressful situations; also by females during copulation.",
+   "acoustics": "Very loud, shrill, long (about 0.5 s) high-pitched calls rich in harmonics, often rasping with noisy nonlinear sections, usually repeated in series."
+  },
+  {
+   "number": 35,
+   "id": 9,
+   "species": "Bonobo",
+   "name": "Whistle",
+   "context": "Opens calling bouts during feeding, rest and travel, often before approaching another party; also during displays, and in variant forms during grooming, agonistic chases and females' copulation calling.",
+   "acoustics": "Long (up to 1.5 s), loud, high-pitched pure tonal calls with a sustained flat or wavering contour, singly or in twos or threes; variants include long low-pitched ones and ones with a rasping, harmonic-rich middle."
+  },
+  {
+   "number": 36,
+   "id": 10,
+   "species": "Bonobo",
+   "name": "Yelp",
+   "context": "Given during feeding and foraging, proportionally more with medium- or low-preference foods.",
+   "acoustics": "Very brief, tonal, low-noise calls with a steep, rapidly falling pitch contour, given singly or in short series of up to three."
+  },
+  {
+   "number": 37,
+   "id": 36,
+   "species": "Gorilla",
+   "name": "Bark",
+   "context": "Mostly by the adult male when mildly alarmed, e.g. on sudden contact with humans or unexpected nearby noises; also when initiating group movement.",
+   "acoustics": "Loud, abrupt, harsh, mostly noisy low-frequency sound with energy below about 3 kHz; units 0.2-0.4 s, usually two-syllabled, given singly or repeated a few times; softer three-note variants have a higher middle note."
+  },
+  {
+   "number": 38,
+   "id": 37,
+   "species": "Gorilla",
+   "name": "Chuckle",
+   "context": "During social play involving physical contact, such as wrestling, tickling and chasing, mainly by infants and juveniles; not heard from animals playing alone.",
+   "acoustics": "Soft, raspy, noisy exhaled sounds without regular voicing, in irregularly spaced short units (0.02-0.10 s); exhalations sometimes alternate with inhaled sounds."
+  },
+  {
+   "number": 39,
+   "id": 38,
+   "species": "Gorilla",
+   "name": "Copulation Grunt",
+   "context": "During copulation, mainly by the mating adult male but also by the female, continuing throughout the mating act.",
+   "acoustics": "Soft, low-pitched, guttural, mostly noisy staccato pulses repeated rapidly (about 9 per second) in long sequences of more than 80 units."
+  },
+  {
+   "number": 40,
+   "id": 39,
+   "species": "Gorilla",
+   "name": "Cough Grunt",
+   "context": "During within-group aggression, by an individual threatening or displacing another, e.g. in disputes over feeding positions, or by a bystander directing it at quarrelling group members.",
+   "acoustics": "Soft, abrupt, low-frequency, mostly noisy units of about 0.2 s, usually in series of several at 0.15-0.4 s intervals that tend to grow louder and faster; includes rapid, whispered, forcefully exhaled variants."
+  },
+  {
+   "number": 41,
+   "id": 40,
+   "species": "Gorilla",
+   "name": "Cry",
+   "context": "By infants when the mother refuses nipple contact; also when left behind or separated from the mother, or stranded and needing help.",
+   "acoustics": "Loud, high-pitched (median energy about 2.6 kHz) sounds mixing tonal and noisy energy, repeated in long bouts; prolonged bouts can escalate into noisier, less structured sounds."
+  },
+  {
+   "number": 42,
+   "id": 41,
+   "species": "Gorilla",
+   "name": "Double Grunt",
+   "context": "Mostly during foraging, less often resting and travel; frequently exchanged between group members, given especially often by the adult male.",
+   "acoustics": "Soft, low-pitched, two-part unit (about 0.7-0.8 s in total), mostly noisy but sometimes partly tonal, the second part often falling; given once or repeated."
+  },
+  {
+   "number": 43,
+   "id": 42,
+   "species": "Gorilla",
+   "name": "Grumble",
+   "context": "During travel, travel pauses, resting and foraging in roughly equal measure, by all age-sex classes.",
+   "acoustics": "Soft, prolonged (about 1.5-2 s, up to 5 s), very low-pitched sound (mean fundamental about 30 Hz) with variable tonal and noisy content; given alone or after short units."
+  },
+  {
+   "number": 44,
+   "id": 43,
+   "species": "Gorilla",
+   "name": "Hoot Chestbeats",
+   "context": "By the adult male during displays toward other groups or lone males, and during displays within his own group.",
+   "acoustics": "Loud series of about 10-15 short (about 0.15 s), largely tonal units at intervals of a second or less, starting low and becoming more strained, ending in percussive chest beats."
+  },
+  {
+   "number": 45,
+   "id": 44,
+   "species": "Gorilla",
+   "name": "Hoot Series",
+   "context": "By any group member when separated from others, mostly while resting, foraging or pausing during travel.",
+   "acoustics": "Loud series of about 15 (3-44) short (0.17-0.22 s), largely tonal units, starting low-pitched and becoming more strained and prolonged; spectral energy higher in females than in the male."
+  },
+  {
+   "number": 46,
+   "id": 45,
+   "species": "Gorilla",
+   "name": "Hum",
+   "context": "While feeding, by all age-sex classes; rarely just before or after feeding, or during resting and travel.",
+   "acoustics": "Soft, prolonged (about 2 s), low-frequency sustained sound described as tonal, though measured noise content varies widely between callers."
+  },
+  {
+   "number": 47,
+   "id": 46,
+   "species": "Gorilla",
+   "name": "Roar",
+   "context": "By the adult male facing a threat, e.g. humans or conspecifics, followed by a lunge or bluff charge; also on sudden close contact or nearby loud noises, without attack.",
+   "acoustics": "Sudden, loud, low-pitched, harsh single burst of broadband noise (energy to about 8 kHz), 0.2-0.65 s, with sharp onset and offset; includes a less deep, more harmonic variant (main energy 1.5-2.4 kHz, up to 0.8 s)."
+  },
+  {
+   "number": 48,
+   "id": 47,
+   "species": "Gorilla",
+   "name": "Scream",
+   "context": "During escalated within-group aggression and quarrels; also in alarming events such as nearby rockfalls, and in one population by females during and after copulation.",
+   "acoustics": "Very loud, shrill, high-pitched sounds (median energy about 1.6 kHz, usually below 3.5 kHz), up to about 2 s long, mostly noisy, repeated up to ten times."
+  },
+  {
+   "number": 49,
+   "id": 48,
+   "species": "Gorilla",
+   "name": "Sexual Whinny",
+   "context": "By the adult male during courtship shortly before copulation, directed at a specific sexually receptive female.",
+   "acoustics": "Soft, rapid train of staccato pulses (about 13 per second) lasting about 1-1.7 s, mostly noisy, with relatively high energy (median about 1.4 kHz)."
+  },
+  {
+   "number": 50,
+   "id": 49,
+   "species": "Gorilla",
+   "name": "Sing",
+   "context": "Only during feeding, by immature individuals (infants and juveniles); not heard from adults in the studied group.",
+   "acoustics": "Soft series of short (about 0.4 s), mainly tonal notes of differing pitch in close succession, low-to-moderate in frequency (median energy about 330 Hz)."
+  },
+  {
+   "number": 51,
+   "id": 50,
+   "species": "Gorilla",
+   "name": "Single Grunt",
+   "context": "Mostly during foraging, less often resting, travel and travel pauses; given by all age-sex classes.",
+   "acoustics": "Soft, low-pitched, single brief unit (mean about 0.5-0.8 s), predominantly noisy and often lacking clear harmonics, occasionally tonal."
+  },
+  {
+   "number": 52,
+   "id": 51,
+   "species": "Gorilla",
+   "name": "Whimper",
+   "context": "By infants seeking nipple contact or trying to nurse, usually close to the mother.",
+   "acoustics": "Soft, plaintive, prolonged (about 0.7 s), mainly tonal sound of moderately high pitch (median energy about 1.4 kHz)."
+  },
+  {
+   "number": 53,
+   "id": 52,
+   "species": "Gorilla",
+   "name": "Whinny",
+   "context": "By the adult male, mainly during travel pauses and resting, often directed at a particular female; occasionally while foraging.",
+   "acoustics": "Soft, rapid train of staccato pulses (about 10 per second) lasting about 2-2.5 s, mostly noisy, with low spectral energy (median about 0.4 kHz)."
+  },
+  {
+   "number": 54,
+   "id": 53,
+   "species": "Orangutan",
+   "name": "Ahh Vocalisation",
+   "context": "Given during intense social play with other individuals, by immatures, younger adult males and mothers, always accompanying a relaxed open-mouth face.",
+   "acoustics": "Short (about 0.1 s), rasping voiced units repeated rhythmically in bouts, with an energy peak around 1 kHz (0.4-3 kHz); airflow direction undetermined."
+  },
+  {
+   "number": 55,
+   "id": 54,
+   "species": "Orangutan",
+   "name": "Ahoor Call",
+   "context": "Given only by adult males during intimidation displays and fights, mainly by the subordinate male in a fight.",
+   "acoustics": "A short inhaled gasp followed by an explosive exhaled tonal unit (0.1-0.5 s; energy peak about 390 Hz) that mainly rises in pitch; given singly or in bouts."
+  },
+  {
+   "number": 56,
+   "id": 55,
+   "species": "Orangutan",
+   "name": "Bared-Teeth Scream",
+   "context": "Given by individuals being attacked and bitten, lasting at least as long as the physical contact; in milder form by females during forced copulation.",
+   "acoustics": "One or several very loud, high-pitched, drawn-out hoarse cries, each of which may end in a choking sound, produced with the mouth wide open and teeth bared."
+  },
+  {
+   "number": 57,
+   "id": 56,
+   "species": "Orangutan",
+   "name": "Bark",
+   "context": "Given by adult males regularly during fights, and occasionally when suddenly startled, e.g. on hearing an unseen observer.",
+   "acoustics": "A single short (0.14-0.35 s), sharp, loud, noisy exhalation through an open mouth, produced without vocal-fold voicing; energy peak about 425 Hz."
+  },
+  {
+   "number": 58,
+   "id": 57,
+   "species": "Orangutan",
+   "name": "Complex Call",
+   "context": "Given by adult males and females during vigorous intimidation displays.",
+   "acoustics": "Long guttural strings with tonal and noisy portions (units about 0.5 s; peak about 375 Hz): short inhaled units alternate with low rolling series that lengthen and rise in pitch; also irregular bouts mixing both elements."
+  },
+  {
+   "number": 59,
+   "id": 58,
+   "species": "Orangutan",
+   "name": "Contact Uff",
+   "context": "Reported only in rehabilitant individuals during close 'touch and smell' contact, when one individual brings its nose to a partner's face.",
+   "acoustics": "Very soft, short, repeated expulsions of air through the nose, audible only at very close range; not accompanied by any particular facial expression."
+  },
+  {
+   "number": 60,
+   "id": 59,
+   "species": "Orangutan",
+   "name": "Crying And Screaming",
+   "context": "Given by frightened or hurt dependent young, especially when separated from their mother, and by females being attacked by males.",
+   "acoustics": "Loud, high-pitched tonal cries (fundamental peak about 2.2 kHz; 1.2-3.1 kHz) interspersed with cramped, choking inhalations, given with a wide-open mouth and teeth hardly exposed."
+  },
+  {
+   "number": 61,
+   "id": 60,
+   "species": "Orangutan",
+   "name": "Fast Long Call",
+   "context": "Given by highly disturbed fully mature adult males toward observers and other group members, mainly when on or near the ground (below 5 m).",
+   "acoustics": "Loud series of melodic tonal pulses (about 0.3 s each; peak about 320 Hz) rising steadily in pitch, alternating with or ending in short bubbling sounds; carries only to middle range."
+  },
+  {
+   "number": 62,
+   "id": 61,
+   "species": "Orangutan",
+   "name": "Fear Squeak",
+   "context": "Given by frightened immatures and, among adults, only by females during copulation, including harassed females during forced copulation.",
+   "acoustics": "Single short (about 0.1 s), sharp units combining a low-frequency tonal component (peak about 620 Hz) with a simultaneous noisy component at higher frequencies."
+  },
+  {
+   "number": 63,
+   "id": 62,
+   "species": "Orangutan",
+   "name": "Frustration Scream",
+   "context": "Given by infants in feeding situations when begging for food, and before suckling.",
+   "acoustics": "Long tonal notes (fundamental peak about 1.2 kHz; 0.7-1.7 kHz) broken by short staccato gasps, each ending with a rise in pitch."
+  },
+  {
+   "number": 64,
+   "id": 63,
+   "species": "Orangutan",
+   "name": "Gorkum",
+   "context": "Given by adolescents and adults of both sexes when disturbed or annoyed, during intimidation displays, and toward predators, dangerous animals or observers.",
+   "acoustics": "Middle-range bouts (about 0.9 s; 0.25-2.4 s; energy peak about 270 Hz) alternating short inhaled units with low rolling element series, emitted with a swollen throat pouch."
+  },
+  {
+   "number": 65,
+   "id": 64,
+   "species": "Orangutan",
+   "name": "Grumble",
+   "context": "Given mostly by fully mature adult males as the soft opening of loud long-distance calling bouts; also alone toward observers, in male confrontations and during copulation.",
+   "acoustics": "Soft, low (about 185 Hz), voiced staccato elements (about 0.045 s) repeated rapidly in exhaled strings about 1 s long, often without inhalation pauses; like a starting engine."
+  },
+  {
+   "number": 66,
+   "id": 65,
+   "species": "Orangutan",
+   "name": "Grumph",
+   "context": "Given by adolescents and adults of both sexes when disturbed or annoyed, toward predators, other dangerous animals or observers.",
+   "acoustics": "Short (about 0.2 s; 0.15-0.5 s), low (energy peak about 265 Hz), voiced inhaled sound, given singly or escalating into longer alternating bouts."
+  },
+  {
+   "number": 67,
+   "id": 66,
+   "species": "Orangutan",
+   "name": "Grunt",
+   "context": "Uncommon; given during play by younger adult males and by a nulliparous female with an immature, and by a younger adult male seeking to copulate.",
+   "acoustics": "A single soft, low (energy peak about 330 Hz), rasping sound about 0.15 s long, produced without vocal-fold voicing and never repeated in series."
+  },
+  {
+   "number": 68,
+   "id": 67,
+   "species": "Orangutan",
+   "name": "Kiss Squeak",
+   "context": "Given by all ages and both sexes when disturbed: toward observers, predators, other large animals such as snakes and sun bears, and other group members.",
+   "acoustics": "Sharp, brief (about 0.4 s), noisy, unvoiced sound made by sucking air through pursed, vibrating lips without hand or object; abrupt onset, broadband energy centred high (about 3.8 kHz)."
+  },
+  {
+   "number": 69,
+   "id": 68,
+   "species": "Orangutan",
+   "name": "Kiss Squeak Hand",
+   "context": "Given in distress toward ground disturbances such as humans, snakes, sun bears or predator models, more often when the perceived threat is high.",
+   "acoustics": "Sharp, noisy, unvoiced inhaled lip sound (about 0.4 s) made with a hand before the lips; lower energy peak (about 2.3 kHz), extra resonance near 1.5 kHz, more spectral peaks."
+  },
+  {
+   "number": 70,
+   "id": 69,
+   "species": "Orangutan",
+   "name": "Kiss Squeak Leaves",
+   "context": "Given by highly distressed individuals in threat situations, notably by unhabituated individuals toward human observers.",
+   "acoustics": "Sharp, noisy, unvoiced inhaled lip sound (about 0.4 s) made through stripped leaves held to the mouth; lowest energy of the variants (peak about 2 kHz, down to 170 Hz)."
+  },
+  {
+   "number": 71,
+   "id": 70,
+   "species": "Orangutan",
+   "name": "Long Call",
+   "context": "Given by fully mature adult males spontaneously, including at or near the night nest, and in response to other males' calls, nearby tree falls or other disturbance.",
+   "acoustics": "Very loud series of booming tonal pulses (about 0.75 s; peak about 360 Hz), rising then falling in pitch, onsets about 1.7 s apart; optional soft rumbling start, bubbling tail."
+  },
+  {
+   "number": 72,
+   "id": 71,
+   "species": "Orangutan",
+   "name": "Lork Call",
+   "context": "Rare; given by adult females and younger adult males toward other group members and predators, and as single units when disturbed or annoyed.",
+   "acoustics": "Loud series of long (about 1 s), noisy tonal pulses (peak about 315 Hz) that rise in pitch, audible over hundreds of metres; airflow direction disputed."
+  },
+  {
+   "number": 73,
+   "id": 72,
+   "species": "Orangutan",
+   "name": "Mating Squeals",
+   "context": "Given by adult females during copulation; some females call habitually while others never do.",
+   "acoustics": "High-pitched, exhaled tonal cries (about 0.15 s; peak about 1.6 kHz) repeated rhythmically for several minutes."
+  },
+  {
+   "number": 74,
+   "id": 73,
+   "species": "Orangutan",
+   "name": "Play Ooh",
+   "context": "Given by immatures during play: in recent recordings only during solitary play, in earlier reports during intense play with others.",
+   "acoustics": "Rapid series of usually more than three short (about 0.1 s), low (peak about 340 Hz) exhaled tonal units about 0.1 s apart, with slightly protruded lips."
+  },
+  {
+   "number": 75,
+   "id": 74,
+   "species": "Orangutan",
+   "name": "Roar",
+   "context": "Documented twice, from subordinate mothers fighting another mother, given before and more intensely during physical contact.",
+   "acoustics": "Loud, exhaled, voiced units about 0.5 s long (0.31-0.63 s) with a widely variable energy peak (about 900 Hz; 345-1809 Hz)."
+  },
+  {
+   "number": 76,
+   "id": 75,
+   "species": "Orangutan",
+   "name": "Rolling Call",
+   "context": "Given by adult males and females during intimidation displays, and by adult females toward predators, including predator models.",
+   "acoustics": "Short strings (about 0.3 s; 0.13-0.73 s) of very brief (about 0.03 s), low, rumbling voiced elements with energy around 240 Hz."
+  },
+  {
+   "number": 77,
+   "id": 76,
+   "species": "Orangutan",
+   "name": "Soft Hoot/Whimper",
+   "context": "Given mostly by frightened infants, especially when separated from their mother or otherwise stressed, and when begging for food.",
+   "acoustics": "Soft, exhaled, nagging tonal sounds made with pouted lips (fundamental peak about 1.8 kHz; 0.8-3.3 kHz), ranging from short units to drawn-out notes."
+  },
+  {
+   "number": 78,
+   "id": 77,
+   "species": "Orangutan",
+   "name": "Throatscrape",
+   "context": "Given mainly by mothers just before collecting their infant, often after it has called in distress; also after breaking branches and near higher-ranking individuals.",
+   "acoustics": "Soft, brief scraping sound (about 0.075 s; energy peak about 600 Hz) of 1-13 glottal pulses, often given two or three times in quick succession."
+  },
+  {
+   "number": 79,
+   "id": 78,
+   "species": "Bonobo",
+   "name": "Infant Scream",
+   "context": "Given by dependent infants and young juveniles in distress: when harassed by a sibling or caught up in aggressive interactions, and when begging the mother for help or to be picked up.",
+   "acoustics": "Shrill, very high-pitched calls (mean pitch about 2.7 kHz, peaks near 3.8 kHz) in one or more bursts of about 0.5 s, only partly voiced, with low harmonicity and marked nonlinear, dysphonated sections."
+  },
+  {
+   "number": 80,
+   "id": 79,
+   "species": "Bonobo",
+   "name": "Pout Moan",
+   "context": "Given mainly by infants and juveniles when begging: early in life as a request for the nipple or a complaint about the mother's behaviour, later when begging for food, objects or body contact, often after refusal; also by adolescent males as appeasement toward a dominant male that treats them roughly.",
+   "acoustics": "Soft, low-pitched, melodious, whining tonal units under 0.2 s, with two harmonics below 1.5 kHz and a rising or single-peaked contour, given singly or in pairs, occasionally in long rhythmic series."
+  }
+ ]
+}

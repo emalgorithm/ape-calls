@@ -1,0 +1,20 @@
+[project]
+name = "ape-calls"
+version = "1.0.0"
+description = "ApeCalls: comparing great ape vocal repertoires by context of use and acoustic form"
+requires-python = ">=3.10"
+dependencies = [
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "pillow",
+    "scipy",
+    "statsmodels",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ape_calls"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

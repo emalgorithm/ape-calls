@@ -1,0 +1,812 @@
+{
+ "0": {
+  "context": [
+   "alarm"
+  ],
+  "loudness": "loud",
+  "pitch": null,
+  "tonality": "tonal",
+  "duration": "sustained",
+  "structure": "repeated"
+ },
+ "1": {
+  "context": [
+   "alarm"
+  ],
+  "loudness": "soft",
+  "pitch": "low-pitch",
+  "tonality": "tonal",
+  "duration": "brief",
+  "structure": "repeated"
+ },
+ "2": {
+  "context": [
+   "aggression"
+  ],
+  "loudness": "loud",
+  "pitch": "low-pitch",
+  "tonality": "noisy",
+  "duration": "brief",
+  "structure": null
+ },
+ "3": {
+  "context": [
+   "coordination"
+  ],
+  "loudness": null,
+  "pitch": null,
+  "tonality": "tonal",
+  "duration": "brief",
+  "structure": "repeated"
+ },
+ "4": {
+  "context": [
+   "coordination"
+  ],
+  "loudness": "loud",
+  "pitch": "high-pitch",
+  "tonality": null,
+  "duration": null,
+  "structure": "repeated"
+ },
+ "5": {
+  "context": [
+   "sex"
+  ],
+  "loudness": "soft",
+  "pitch": "low-pitch",
+  "tonality": "noisy",
+  "duration": null,
+  "structure": "repeated"
+ },
+ "6": {
+  "context": [
+   "sex"
+  ],
+  "loudness": null,
+  "pitch": "high-pitch",
+  "tonality": "tonal",
+  "duration": "brief",
+  "structure": "repeated"
+ },
+ "7": {
+  "context": [
+   "aggression"
+  ],
+  "loudness": null,
+  "pitch": "low-pitch",
+  "tonality": "noisy",
+  "duration": "brief",
+  "structure": "single"
+ },
+ "8": {
+  "context": [
+   "food"
+  ],
+  "loudness": "soft",
+  "pitch": "low-pitch",
+  "tonality": "noisy",
+  "duration": null,
+  "structure": "repeated"
+ },
+ "9": {
+  "context": [
+   "affiliation",
+   "distress"
+  ],
+  "loudness": null,
+  "pitch": "low-pitch",
+  "tonality": "noisy",
+  "duration": null,
+  "structure": "repeated"
+ },
+ "10": {
+  "context": [
+   "affiliation"
+  ],
+  "loudness": "soft",
+  "pitch": "low-pitch",
+  "tonality": null,
+  "duration": "brief",
+  "structure": null
+ },
+ "11": {
+  "context": [
+   "distress"
+  ],
+  "loudness": "soft",
+  "pitch": "low-pitch",
+  "tonality": "tonal",
+  "duration": null,
+  "structure": "single"
+ },
+ "12": {
+  "context": [
+   "food"
+  ],
+  "loudness": null,
+  "pitch": null,
+  "tonality": null,
+  "duration": "brief",
+  "structure": "single"
+ },
+ "13": {
+  "context": [
+   "play"
+  ],
+  "loudness": null,
+  "pitch": "low-pitch",
+  "tonality": "noisy",
+  "duration": null,
+  "structure": "repeated"
+ },
+ "14": {
+  "context": [],
+  "loudness": null,
+  "pitch": null,
+  "tonality": null,
+  "duration": null,
+  "structure": "repeated"
+ },
+ "15": {
+  "context": [
+   "affiliation"
+  ],
+  "loudness": "soft",
+  "pitch": "low-pitch",
+  "tonality": "noisy",
+  "duration": null,
+  "structure": "repeated"
+ },
+ "16": {
+  "context": [
+   "affiliation",
+   "distress"
+  ],
+  "loudness": "loud",
+  "pitch": null,
+  "tonality": null,
+  "duration": null,
+  "structure": "repeated"
+ },
+ "17": {
+  "context": [
+   "affiliation",
+   "distress"
+  ],
+  "loudness": "loud",
+  "pitch": "high-pitch",
+  "tonality": null,
+  "duration": null,
+  "structure": "repeated"
+ },
+ "18": {
+  "context": [],
+  "loudness": "soft",
+  "pitch": "low-pitch",
+  "tonality": "tonal",
+  "duration": null,
+  "structure": "single"
+ },
+ "19": {
+  "context": [
+   "aggression"
+  ],
+  "loudness": "loud",
+  "pitch": "low-pitch",
+  "tonality": null,
+  "duration": "sustained",
+  "structure": null
+ },
+ "20": {
+  "context": [
+   "distress"
+  ],
+  "loudness": "loud",
+  "pitch": "high-pitch",
+  "tonality": "tonal",
+  "duration": null,
+  "structure": "repeated"
+ },
+ "21": {
+  "context": [
+   "distress"
+  ],
+  "loudness": "loud",
+  "pitch": "high-pitch",
+  "tonality": "tonal",
+  "duration": "sustained",
+  "structure": "repeated"
+ },
+ "22": {
+  "context": [
+   "distress"
+  ],
+  "loudness": "loud",
+  "pitch": "high-pitch",
+  "tonality": "tonal",
+  "duration": "sustained",
+  "structure": "repeated"
+ },
+ "23": {
+  "context": [
+   "coordination"
+  ],
+  "loudness": "soft",
+  "pitch": "low-pitch",
+  "tonality": "tonal",
+  "duration": "brief",
+  "structure": "repeated"
+ },
+ "24": {
+  "context": [
+   "distress"
+  ],
+  "loudness": "soft",
+  "pitch": "low-pitch",
+  "tonality": "tonal",
+  "duration": null,
+  "structure": "repeated"
+ },
+ "25": {
+  "context": [
+   "aggression"
+  ],
+  "loudness": null,
+  "pitch": null,
+  "tonality": "tonal",
+  "duration": "brief",
+  "structure": "repeated"
+ },
+ "26": {
+  "context": [
+   "food"
+  ],
+  "loudness": "soft",
+  "pitch": "low-pitch",
+  "tonality": "noisy",
+  "duration": "brief",
+  "structure": null
+ },
+ "27": {
+  "context": [
+   "coordination"
+  ],
+  "loudness": "loud",
+  "pitch": "high-pitch",
+  "tonality": "tonal",
+  "duration": "brief",
+  "structure": "repeated"
+ },
+ "28": {
+  "context": [
+   "coordination"
+  ],
+  "loudness": null,
+  "pitch": "low-pitch",
+  "tonality": "noisy",
+  "duration": "brief",
+  "structure": "repeated"
+ },
+ "29": {
+  "context": [
+   "affiliation",
+   "distress"
+  ],
+  "loudness": null,
+  "pitch": null,
+  "tonality": "noisy",
+  "duration": "brief",
+  "structure": "repeated"
+ },
+ "30": {
+  "context": [
+   "play"
+  ],
+  "loudness": "soft",
+  "pitch": "low-pitch",
+  "tonality": "noisy",
+  "duration": null,
+  "structure": "repeated"
+ },
+ "31": {
+  "context": [
+   "food"
+  ],
+  "loudness": "soft",
+  "pitch": "high-pitch",
+  "tonality": "tonal",
+  "duration": "brief",
+  "structure": null
+ },
+ "32": {
+  "context": [
+   "food"
+  ],
+  "loudness": "soft",
+  "pitch": "high-pitch",
+  "tonality": "tonal",
+  "duration": "brief",
+  "structure": null
+ },
+ "33": {
+  "context": [
+   "distress"
+  ],
+  "loudness": "loud",
+  "pitch": "high-pitch",
+  "tonality": null,
+  "duration": "sustained",
+  "structure": "repeated"
+ },
+ "34": {
+  "context": [
+   "coordination"
+  ],
+  "loudness": "loud",
+  "pitch": "high-pitch",
+  "tonality": "tonal",
+  "duration": "sustained",
+  "structure": null
+ },
+ "35": {
+  "context": [
+   "food"
+  ],
+  "loudness": null,
+  "pitch": null,
+  "tonality": "tonal",
+  "duration": "brief",
+  "structure": null
+ },
+ "36": {
+  "context": [
+   "alarm"
+  ],
+  "loudness": "loud",
+  "pitch": "low-pitch",
+  "tonality": "noisy",
+  "duration": null,
+  "structure": null
+ },
+ "37": {
+  "context": [
+   "play"
+  ],
+  "loudness": "soft",
+  "pitch": null,
+  "tonality": "noisy",
+  "duration": "brief",
+  "structure": "repeated"
+ },
+ "38": {
+  "context": [
+   "sex"
+  ],
+  "loudness": "soft",
+  "pitch": "low-pitch",
+  "tonality": "noisy",
+  "duration": "brief",
+  "structure": "repeated"
+ },
+ "39": {
+  "context": [
+   "aggression"
+  ],
+  "loudness": "soft",
+  "pitch": "low-pitch",
+  "tonality": "noisy",
+  "duration": "brief",
+  "structure": "repeated"
+ },
+ "40": {
+  "context": [
+   "distress"
+  ],
+  "loudness": "loud",
+  "pitch": "high-pitch",
+  "tonality": null,
+  "duration": "sustained",
+  "structure": "repeated"
+ },
+ "41": {
+  "context": [
+   "food"
+  ],
+  "loudness": "soft",
+  "pitch": "low-pitch",
+  "tonality": "noisy",
+  "duration": null,
+  "structure": null
+ },
+ "42": {
+  "context": [
+   "coordination",
+   "food"
+  ],
+  "loudness": "soft",
+  "pitch": "low-pitch",
+  "tonality": null,
+  "duration": "sustained",
+  "structure": "single"
+ },
+ "43": {
+  "context": [
+   "aggression"
+  ],
+  "loudness": "loud",
+  "pitch": null,
+  "tonality": "tonal",
+  "duration": "brief",
+  "structure": "repeated"
+ },
+ "44": {
+  "context": [
+   "coordination"
+  ],
+  "loudness": "loud",
+  "pitch": null,
+  "tonality": "tonal",
+  "duration": "brief",
+  "structure": "repeated"
+ },
+ "45": {
+  "context": [
+   "food"
+  ],
+  "loudness": "soft",
+  "pitch": "low-pitch",
+  "tonality": null,
+  "duration": "sustained",
+  "structure": null
+ },
+ "46": {
+  "context": [
+   "aggression",
+   "alarm"
+  ],
+  "loudness": "loud",
+  "pitch": "low-pitch",
+  "tonality": "noisy",
+  "duration": "brief",
+  "structure": "single"
+ },
+ "47": {
+  "context": [
+   "aggression"
+  ],
+  "loudness": "loud",
+  "pitch": "high-pitch",
+  "tonality": "noisy",
+  "duration": "sustained",
+  "structure": "repeated"
+ },
+ "48": {
+  "context": [
+   "sex"
+  ],
+  "loudness": "soft",
+  "pitch": null,
+  "tonality": "noisy",
+  "duration": null,
+  "structure": "repeated"
+ },
+ "49": {
+  "context": [
+   "food"
+  ],
+  "loudness": "soft",
+  "pitch": "low-pitch",
+  "tonality": "tonal",
+  "duration": "brief",
+  "structure": "repeated"
+ },
+ "50": {
+  "context": [
+   "food"
+  ],
+  "loudness": "soft",
+  "pitch": "low-pitch",
+  "tonality": "noisy",
+  "duration": "brief",
+  "structure": "single"
+ },
+ "51": {
+  "context": [],
+  "loudness": "soft",
+  "pitch": "high-pitch",
+  "tonality": "tonal",
+  "duration": "sustained",
+  "structure": null
+ },
+ "52": {
+  "context": [
+   "affiliation"
+  ],
+  "loudness": "soft",
+  "pitch": "low-pitch",
+  "tonality": "noisy",
+  "duration": null,
+  "structure": "repeated"
+ },
+ "53": {
+  "context": [
+   "play"
+  ],
+  "loudness": null,
+  "pitch": null,
+  "tonality": "noisy",
+  "duration": "brief",
+  "structure": "repeated"
+ },
+ "54": {
+  "context": [
+   "aggression"
+  ],
+  "loudness": null,
+  "pitch": "low-pitch",
+  "tonality": "tonal",
+  "duration": "brief",
+  "structure": null
+ },
+ "55": {
+  "context": [
+   "distress"
+  ],
+  "loudness": "loud",
+  "pitch": "high-pitch",
+  "tonality": "noisy",
+  "duration": "sustained",
+  "structure": null
+ },
+ "56": {
+  "context": [
+   "aggression"
+  ],
+  "loudness": "loud",
+  "pitch": "low-pitch",
+  "tonality": "noisy",
+  "duration": "brief",
+  "structure": "single"
+ },
+ "57": {
+  "context": [
+   "aggression"
+  ],
+  "loudness": null,
+  "pitch": "low-pitch",
+  "tonality": null,
+  "duration": "sustained",
+  "structure": "repeated"
+ },
+ "58": {
+  "context": [
+   "affiliation"
+  ],
+  "loudness": "soft",
+  "pitch": null,
+  "tonality": "noisy",
+  "duration": "brief",
+  "structure": "repeated"
+ },
+ "59": {
+  "context": [
+   "distress"
+  ],
+  "loudness": "loud",
+  "pitch": "high-pitch",
+  "tonality": "tonal",
+  "duration": null,
+  "structure": "repeated"
+ },
+ "60": {
+  "context": [
+   "alarm"
+  ],
+  "loudness": "loud",
+  "pitch": "low-pitch",
+  "tonality": "tonal",
+  "duration": null,
+  "structure": "repeated"
+ },
+ "61": {
+  "context": [
+   "distress",
+   "sex"
+  ],
+  "loudness": null,
+  "pitch": null,
+  "tonality": null,
+  "duration": "brief",
+  "structure": "single"
+ },
+ "62": {
+  "context": [
+   "food"
+  ],
+  "loudness": null,
+  "pitch": null,
+  "tonality": "tonal",
+  "duration": "sustained",
+  "structure": "repeated"
+ },
+ "63": {
+  "context": [
+   "aggression",
+   "alarm"
+  ],
+  "loudness": null,
+  "pitch": "low-pitch",
+  "tonality": null,
+  "duration": null,
+  "structure": "repeated"
+ },
+ "64": {
+  "context": [
+   "coordination"
+  ],
+  "loudness": "soft",
+  "pitch": "low-pitch",
+  "tonality": null,
+  "duration": null,
+  "structure": "repeated"
+ },
+ "65": {
+  "context": [
+   "alarm"
+  ],
+  "loudness": null,
+  "pitch": "low-pitch",
+  "tonality": null,
+  "duration": "brief",
+  "structure": null
+ },
+ "66": {
+  "context": [
+   "play",
+   "sex"
+  ],
+  "loudness": "soft",
+  "pitch": "low-pitch",
+  "tonality": "noisy",
+  "duration": "brief",
+  "structure": "single"
+ },
+ "67": {
+  "context": [
+   "alarm"
+  ],
+  "loudness": null,
+  "pitch": "high-pitch",
+  "tonality": "noisy",
+  "duration": "brief",
+  "structure": null
+ },
+ "68": {
+  "context": [
+   "alarm",
+   "distress"
+  ],
+  "loudness": null,
+  "pitch": null,
+  "tonality": "noisy",
+  "duration": "brief",
+  "structure": null
+ },
+ "69": {
+  "context": [
+   "alarm",
+   "distress"
+  ],
+  "loudness": null,
+  "pitch": null,
+  "tonality": "noisy",
+  "duration": "brief",
+  "structure": null
+ },
+ "70": {
+  "context": [
+   "alarm",
+   "coordination"
+  ],
+  "loudness": "loud",
+  "pitch": "low-pitch",
+  "tonality": "tonal",
+  "duration": null,
+  "structure": "repeated"
+ },
+ "71": {
+  "context": [
+   "alarm"
+  ],
+  "loudness": "loud",
+  "pitch": "low-pitch",
+  "tonality": null,
+  "duration": "sustained",
+  "structure": "repeated"
+ },
+ "72": {
+  "context": [
+   "sex"
+  ],
+  "loudness": null,
+  "pitch": "high-pitch",
+  "tonality": "tonal",
+  "duration": "brief",
+  "structure": "repeated"
+ },
+ "73": {
+  "context": [
+   "play"
+  ],
+  "loudness": null,
+  "pitch": "low-pitch",
+  "tonality": "tonal",
+  "duration": "brief",
+  "structure": "repeated"
+ },
+ "74": {
+  "context": [
+   "aggression"
+  ],
+  "loudness": "loud",
+  "pitch": null,
+  "tonality": null,
+  "duration": null,
+  "structure": null
+ },
+ "75": {
+  "context": [
+   "aggression",
+   "alarm"
+  ],
+  "loudness": null,
+  "pitch": "low-pitch",
+  "tonality": null,
+  "duration": "brief",
+  "structure": "repeated"
+ },
+ "76": {
+  "context": [
+   "distress",
+   "food"
+  ],
+  "loudness": "soft",
+  "pitch": "high-pitch",
+  "tonality": "tonal",
+  "duration": null,
+  "structure": null
+ },
+ "77": {
+  "context": [
+   "affiliation"
+  ],
+  "loudness": "soft",
+  "pitch": null,
+  "tonality": "noisy",
+  "duration": "brief",
+  "structure": "repeated"
+ },
+ "78": {
+  "context": [
+   "distress"
+  ],
+  "loudness": null,
+  "pitch": "high-pitch",
+  "tonality": "noisy",
+  "duration": "brief",
+  "structure": null
+ },
+ "79": {
+  "context": [
+   "affiliation",
+   "distress",
+   "food"
+  ],
+  "loudness": "soft",
+  "pitch": "low-pitch",
+  "tonality": "tonal",
+  "duration": "brief",
+  "structure": null
+ }
+}
